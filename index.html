@@ -129,6 +129,16 @@ nav a:hover,nav a:focus-visible{background:var(--soft);outline:none}
 .cb .big{font-size:clamp(19px,2.4vw,23px);font-weight:600;word-break:break-all;margin:0}
 .cb a{color:#fff}
 .cb .lb{margin:0 0 6px;color:#ecd9d6;font-size:14px}
+.msg{max-width:760px}
+.msg p{line-height:1.95}
+.msg .sign{text-align:right;color:var(--sub);margin-top:1.4em}
+.faq{display:grid;gap:10px;margin-top:20px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:600;padding:16px 0;list-style:none;position:relative;padding-right:28px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:12px;font-size:22px;color:var(--rose)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0 0 16px;color:var(--sub)}
 footer{background:var(--brown);color:#d9c3bf;border-top:1px solid rgba(255,255,255,.12);padding:22px max(5vw,16px);font-size:13px;text-align:center}
 </style>
 </head>
@@ -141,10 +151,11 @@ footer{background:var(--brown);color:#d9c3bf;border-top:1px solid rgba(255,255,2
       <span>田中理学療法士事務所</span>
     </a>
     <nav aria-label="ページ内">
+      <a href="#message">代表の思い</a>
+      <a href="#profile">プロフィール</a>
       <a href="#service">支援内容</a>
       <a href="#flow">支援の流れ</a>
-      <a href="#idea">大切にしていること</a>
-      <a href="#profile">プロフィール</a>
+      <a href="#faq">よくある質問</a>
     </nav>
     <a class="tel" href="#contact">ご相談</a>
   </div>
@@ -161,28 +172,19 @@ footer{background:var(--brown);color:#d9c3bf;border-top:1px solid rgba(255,255,2
         <a class="btn b1" href="#contact">無料で相談する</a>
         <a class="btn b2" href="#service">支援内容を見る</a>
       </div>
-      <p class="note">11法人13施設の通所介護事業所を支援中（2026年12月現在）／オンラインでのご相談にも対応しています</p>
+      <p class="note">11法人13施設の通所介護事業所を支援中（2026年12月現在）<br>運営指導の立ち会い計4回、いずれも返還なし／オンラインでのご相談にも対応しています</p>
     </div>
     <figure class="photo"><img src="hero.jpg" width="860" height="942" alt="木の机に手を組んで座り、笑顔を見せる代表の田中直樹"></figure>
   </div>
 </section>
 
-<section class="band">
-  <div class="in">
-    <h2>こんなお悩みはありませんか？</h2>
-    <ul class="worry">
-      <li>加算の算定を考えているが、何から始めればいいか分からない</li>
-      <li>個別機能訓練の内容が適切か分からない</li>
-      <li>計画書やアセスメントが「これでいいのか」不安</li>
-      <li>加算は算定しているが、現場が回っていない</li>
-      <li>現場での取り組みを定着させたい</li>
-      <li>相談できるリハビリ専門職がいない</li>
-    </ul>
-    <p class="arrow">一つひとつの施設に合わせた、オーダーメイドの支援を行います。</p>
-  </div>
-</section>
 
-<section class="band" style="background:var(--soft)">
+
+
+
+
+
+<section class="band" id="feature">
   <div class="in promise">
     <div class="art map" aria-label="ひとつの事務所から、いくつもの通所介護事業所へ理学療法士が通う様子の絵">
       <svg viewBox="0 0 520 470" role="img">
@@ -207,7 +209,7 @@ footer{background:var(--brown);color:#d9c3bf;border-top:1px solid rgba(255,255,2
         <path d="M260 222c-14 0-22-9-22-22 14 0 22 9 22 22z" fill="#fff"/>
         <path d="M260 214c0-13 8-21 22-21 0 13-8 21-22 21z" fill="#f6c9d1"/>
         <text x="260" y="266" text-anchor="middle" fill="#fff" style="font:700 13px 'Zen Kaku Gothic New',sans-serif">田中理学療法士</text><text x="260" y="283" text-anchor="middle" fill="#fff" style="font:700 13px 'Zen Kaku Gothic New',sans-serif">事務所</text>
-        <g transform="translate(260 40)"><rect x="-130" y="-20" width="260" height="40" rx="20" fill="var(--brown)"/><text x="0" y="6" text-anchor="middle" fill="#fff" style="font:600 15px 'Noto Sans JP',sans-serif">定期的に訪問します</text></g>
+        <g transform="translate(260 40)"><rect x="-160" y="-20" width="320" height="40" rx="20" fill="var(--brown)"/><text x="0" y="6" text-anchor="middle" fill="#fff" style="font:600 15px 'Noto Sans JP',sans-serif">理学療法士を、いくつもの施設でシェアする</text></g>
       </svg>
       <p class="map-cap">ひとつの事務所から、11法人13施設の通所介護事業所へ通っています</p>
     </div>
@@ -221,7 +223,38 @@ footer{background:var(--brown);color:#d9c3bf;border-top:1px solid rgba(255,255,2
     </div>
   </div>
 </section>
-
+<section class="band" id="message" style="background:var(--soft)">
+  <div class="in msg">
+    <p class="kicker">代表の思い</p>
+    <h2>「誰がやるか」ではなく、<br>「何をどうやるか」。</h2>
+    <p>病院に勤めていたころ、デイサービスで機能訓練を担当している看護師さんから「機能訓練をしているけれど、どう動いてもらったらいいのか分からない」と相談を受けたことがあります。私が気をつけていることをお伝えすると、しばらくして利用者さんが楽に過ごせるようになり、職員さんからもお礼の言葉をいただきました。</p>
+    <p>そのとき、リハビリや機能訓練は「誰がやるか」より「何をどうやるか」が大切だと感じました。その方に何が必要かが分かれば、職員さんの手でも結果は表れてきます。</p>
+    <p>デイサービスは限られた人数で、専門外のことも職員さんが何とか乗り越えている場所です。病院と在宅で積んできた経験を、利用者さん・職員さん・経営者さんに届けたい。そう考えて、2021年に田中理学療法士事務所を立ち上げました。</p>
+    <p class="sign">田中理学療法士事務所　代表　田中 直樹</p>
+  </div>
+</section>
+<section class="band" id="profile">
+  <div class="in prof">
+    <figure class="ph"><img src="profile.jpg" width="480" height="480" alt="親指を立てて笑う田中直樹" loading="lazy"></figure>
+    <div>
+      <p class="kicker">プロフィール</p>
+      <h2 style="margin-bottom:0">田中 直樹</h2>
+      <p class="role-title">理学療法士／地域理学療法認定理学療法士</p>
+      <div class="quals"><span>理学療法士</span><span>登録理学療法士</span><span>地域理学療法認定理学療法士</span></div>
+      <ul class="tl">
+        <li><b>2007年</b><span>理学療法士免許を取得</span></li>
+        <li><b>病院</b><span>高槻市の急性期病院で4年勤務</span></li>
+        <li><b>在宅</b><span>同じ法人の訪問看護ステーションで約5年、在宅リハビリに携わる</span></li>
+        <li><b>地域</b><span>京都府南丹市の地域の病院で6年、急性期から生活期まで幅広く経験</span></li>
+        <li><b>2021年11月</b><span>田中理学療法士事務所として独立。通所介護に特化した支援を始める</span></li>
+        <li><b>2026年</b><span>地域理学療法認定理学療法士を取得（大阪府内の取得者は150名、2026/03/31時点）</span></li>
+        <li><b>現在</b><span>11法人13施設の通所介護事業所を支援しています（2026年12月現在）。10〜30名規模の事業所が中心です</span></li>
+      </ul>
+      <p class="trust">2024年から2026年に計4回の運営指導に立ち会い、いずれも返還なしで終えています。</p>
+      <p>事務所の理学療法士2名で担当します。</p>
+    </div>
+  </div>
+</section>
 <section class="band dark" id="service">
   <div class="in">
     <h2>提供できる支援</h2>
@@ -236,7 +269,6 @@ footer{background:var(--brown);color:#d9c3bf;border-top:1px solid rgba(255,255,2
     <div class="chips"><span>スポット支援・継続支援どちらにも対応</span><span>オンライン対応可</span><span>「これで大丈夫？」の日常的なご相談も</span></div>
   </div>
 </section>
-
 <section class="band" id="flow">
   <div class="in">
     <h2>支援の流れ（例）</h2>
@@ -267,10 +299,8 @@ footer{background:var(--brown);color:#d9c3bf;border-top:1px solid rgba(255,255,2
       </div>
     </div>
 
-    <div class="fee"><p><b>料金について</b>　関わり方や施設の規模に合わせて、施設ごとにご提案します。ご相談は無料です。</p></div>
   </div>
 </section>
-
 <section class="band" id="idea" style="background:var(--soft)">
   <div class="in idea">
     <figure class="photo"><img src="stretch.jpg" width="820" height="962" alt="椅子に座って体の横を伸ばす体操を見せる田中直樹" loading="lazy"></figure>
@@ -283,35 +313,39 @@ footer{background:var(--brown);color:#d9c3bf;border-top:1px solid rgba(255,255,2
         <li>「やらされ感」を作らない</li>
         <li>続けられる運用を一緒に考える</li>
       </ul>
-      <p>加算が取れることだけが目的ではありません。私たちが入ったあと、管理者さんと職員さんが安心して続けられること。書類にかかっていた専門職の時間を、利用者さんとの関わりに戻すことを大切にしています。</p>
+      <p>加算の算定は目的ではなく、利用者さんが少しでも良い毎日を送るための手段だと考えています。なぜその訓練をするのかを、経営者さん・職員さんと共有するところから始めます。</p>
+      <p>私たちが入ったあと、管理者さんと職員さんが安心して続けられること。書類にかかっていた専門職の時間を、利用者さんとの関わりに戻すことを大切にしています。</p>
       <p>もうひとつの目標は、<b>理学療法士の新しい働き方</b>を形にすることです。決まった場所と時間に縛られず、訪問と在宅の仕事を組み合わせて専門性を生かす。そんな働き方を、この事務所で試し、広げていきます。</p>
     </div>
   </div>
 </section>
-
-<section class="band" id="profile">
-  <div class="in prof">
-    <figure class="ph"><img src="profile.jpg" width="480" height="480" alt="親指を立てて笑う田中直樹" loading="lazy"></figure>
-    <div>
-      <p class="kicker">プロフィール</p>
-      <h2 style="margin-bottom:0">田中 直樹</h2>
-      <p class="role-title">理学療法士／地域理学療法認定理学療法士</p>
-      <div class="quals"><span>理学療法士</span><span>登録理学療法士</span><span>地域理学療法認定理学療法士</span></div>
-      <ul class="tl">
-        <li><b>2007年</b><span>理学療法士免許を取得</span></li>
-        <li><b>病院</b><span>高槻市の急性期病院で4年勤務</span></li>
-        <li><b>在宅</b><span>同じ法人の訪問看護ステーションで約5年、在宅リハビリに携わる</span></li>
-        <li><b>地域</b><span>京都府南丹市の地域の病院で6年、急性期から生活期まで幅広く経験</span></li>
-        <li><b>2021年11月</b><span>田中理学療法士事務所として独立。通所介護に特化した支援を始める</span></li>
-        <li><b>2026年</b><span>地域理学療法認定理学療法士を取得（大阪府内の取得者は150名、2026/03/31時点）</span></li>
-        <li><b>現在</b><span>11法人13施設の通所介護事業所を支援しています（2026年12月現在）。10〜30名規模の事業所が中心です</span></li>
-      </ul>
-      <p class="trust">2024年から2026年に計4回の運営指導に立ち会い、いずれも返還なしで終えています。</p>
-      <p>事務所の理学療法士2名で担当します。</p>
+<section class="band" id="worry">
+  <div class="in">
+    <h2>こんなときはご相談ください</h2>
+    <ul class="worry">
+      <li>加算の算定を考えているが、何から始めればいいか分からない</li>
+      <li>個別機能訓練の内容が適切か分からない</li>
+      <li>計画書やアセスメントが「これでいいのか」不安</li>
+      <li>加算は算定しているが、現場が回っていない</li>
+      <li>現場での取り組みを定着させたい</li>
+      <li>相談できるリハビリ専門職がいない</li>
+    </ul>
+    <p class="arrow">一つひとつの施設に合わせて、オーダーメイドで支援します。</p>
+    <p style="text-align:center;margin-top:18px"><a class="btn b1" href="#contact">無料で相談する</a></p>
+  </div>
+</section>
+<section class="band" id="faq" style="background:var(--soft)">
+  <div class="in">
+    <h2>よくある質問</h2>
+    <div class="faq">
+      <details><summary>どの地域まで来てもらえますか？</summary><p>大阪・京都を中心に伺っています。ほかの地域もご相談ください。オンラインでのご相談にも対応しています。</p></details>
+      <details><summary>計画書は誰が作りますか？</summary><p>個別機能訓練計画書と通所介護計画書の原案は、私たち事務所の理学療法士が作ります。利用者さん・ご家族への説明と同意は、職員の皆さんにお願いしています。</p></details>
+      <details><summary>訪問はどのくらいの頻度ですか？</summary><p>施設の規模や関わり方に合わせて決めます。定期的に伺い、新しい利用者さんや気になる方が出たときにもご相談に応じます。</p></details>
+      <details><summary>一部の業務だけお願いすることはできますか？</summary><p>できます。LIFEの提出だけ、計画書のチェックだけといったスポットの支援にも対応しています。</p></details>
+      <details><summary>料金はどのくらいですか？</summary><p>関わり方や施設の規模に合わせて、施設ごとにご提案します。ご相談は無料です。</p></details>
     </div>
   </div>
 </section>
-
 <section class="band contact" id="contact">
   <div class="in">
     <h2>ご依頼・ご相談について</h2>
