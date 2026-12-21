@@ -79,8 +79,9 @@ nav a:hover,nav a:focus-visible{background:var(--soft);outline:none}
 .dark{background:var(--brown);color:#fff}
 .dark .lede{color:#ecd9d6}
 .svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:rgba(255,255,255,.16);border-radius:14px;overflow:hidden;margin-top:24px}
+.svc .sv:last-child{grid-column:span 2}
 @media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}.svc .sv:last-child{grid-column:auto}}
 .sv{background:color-mix(in srgb,var(--brown) 88%,#000);padding:22px}
 .sv h3{color:#fff}.sv p{color:#ead6d3;margin:0;font-size:15px}
 .sv .tag{display:inline-block;font-size:12px;color:#4a2d2c;background:#f6c9d1;border-radius:999px;padding:1px 10px;margin-bottom:8px;font-weight:600}
@@ -228,7 +229,6 @@ footer{background:var(--brown);color:#d9c3bf;border-top:1px solid rgba(255,255,2
       <div class="sv"><span class="tag">加算</span><h3>LIFE関連加算</h3><p>科学的介護推進体制加算の提出データを用意して提出します。ADL維持等加算の算定にもつなげます。</p></div>
       <div class="sv"><span class="tag">書類</span><h3>アセスメントから計画書作成</h3><p>アセスメントから個別機能訓練計画書、通所介護計画書の原案まで。今の計画書のチェックだけのご相談もどうぞ。</p></div>
       <div class="sv"><span class="tag">現場</span><h3>現場への落とし込み・定着</h3><p>職員研修や日々の訓練への助言で、取り組みが現場に根づくまで伴走します。</p></div>
-      <div class="sv"><span class="tag">仕組み</span><h3>アプリとAIで書類を軽く</h3><p>利用者さんの情報・計画書・LIFEを、事務所の個別機能訓練アプリでまとめて管理します。</p></div>
     </div>
     <div class="chips"><span>スポット支援・継続支援どちらにも対応</span><span>オンライン対応可</span><span>「これで大丈夫？」の日常的なご相談も</span></div>
   </div>
@@ -245,7 +245,7 @@ footer{background:var(--brown);color:#d9c3bf;border-top:1px solid rgba(255,255,2
     </ol>
 
     <h2 style="margin-top:56px">事務所と職員の皆さんの分担</h2>
-    <p class="lede">書類と専門的な確認は事務所、日々の観察と訓練は職員の皆さん。お互いの得意なところで分けます。</p>
+    <p class="lede">書類と専門的な確認は私たち、日々の観察と訓練は職員の皆さん。お互いの得意なところで分けます。</p>
     <div class="roles">
       <div class="role us"><h3>田中理学療法士事務所</h3>
         <ul>
@@ -260,7 +260,6 @@ footer{background:var(--brown);color:#d9c3bf;border-top:1px solid rgba(255,255,2
           <li>訪問日の利用者さんの調整</li>
           <li>利用者さん・ご家族への説明と同意</li>
           <li>日々の観察と記録、訓練での実施</li>
-          <li>計画書の印刷</li>
         </ul>
       </div>
     </div>
@@ -281,7 +280,7 @@ footer{background:var(--brown);color:#d9c3bf;border-top:1px solid rgba(255,255,2
         <li>「やらされ感」を作らない</li>
         <li>続けられる運用を一緒に考える</li>
       </ul>
-      <p>加算が取れることだけが目的ではありません。事務所が入ったあと、管理者さんと職員さんが安心して続けられること。書類にかかっていた専門職の時間を、利用者さんとの関わりに戻すことを大切にしています。</p>
+      <p>加算が取れることだけが目的ではありません。私たちが入ったあと、管理者さんと職員さんが安心して続けられること。書類にかかっていた専門職の時間を、利用者さんとの関わりに戻すことを大切にしています。</p>
       <p>もうひとつの目標は、<b>理学療法士の新しい働き方</b>を形にすることです。決まった場所と時間に縛られず、訪問と在宅の仕事を組み合わせて専門性を生かす。そんな働き方を、この事務所で試し、広げていきます。</p>
     </div>
   </div>
